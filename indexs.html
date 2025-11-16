@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My n8n Workflow</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        main {
+            max-width: 800px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            margin-top: 0;
+        }
+        p {
+            line-height: 1.6;
+        }
+        .workflow-step {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-left: 5px solid #4CAF50;
+            background-color: #f9f9f9;
+            border-radius: 5px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #eee;
+            margin-top: 30px;
+        }
+        a {
+            color: #4CAF50;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>My n8n Workflow</h1>
+    </header>
+    <main>
+        <h2>Workflow Overview</h2>
+        <p>This is a simple workflow to send emails using n8n. You can import the workflow JSON from GitHub and add your credentials to run it.</p>
+
+        <div class="workflow-step">
+            <h3>Step 1: Import Workflow</h3>
+            <p>Download the workflow JSON file from <a href="https://github.com/yourusername/your-repo">GitHub</a> and import it into your n8n instance.</p>
+        </div>
+
+        <div class="workflow-step">
+            <h3>Step 2: Add Credentials</h3>
+            <p>Add your Gmail credentials (or any service you use) in the respective node to allow sending messages.</p>
+        </div>
+
+        <div class="workflow-step">
+            <h3>Step 3: Trigger Workflow</h3>
+            <p>Click the trigger button or schedule the workflow to automatically send messages.</p>
+        </div>
+
+        <div class="workflow-step">
+            <h3>Step 4: Test Workflow</h3>
+            <p>Ensure everything works by testing with your email address. You should receive the test message successfully.</p>
+        </div>
+    </main>
+    <footer>
+        &copy; 2025 My n8n Workflows | Hosted on <a href="https://pages.github.com/">GitHub Pages</a>
+    </footer>
+</body>
+</html>
